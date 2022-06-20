@@ -18,3 +18,6 @@ This app has some basic slideshow functionality.
 Aspect Slider should also play well with tablets, but as I do not own an Andoid tablet yet, could only test it in the simuator.
 
 This is actually the very first Android app which I developed and completed.
+
+## Install via Google Play Store
+https://play.google.com/store/apps/details?id=de.westfalen.fuldix.aspectslider
