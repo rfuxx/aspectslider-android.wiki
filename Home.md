@@ -1,4 +1,4 @@
-#Aspect Slider
+# Aspect Slider
 
 a Picture slideshow suited for good use of screenspace with different aspect ratio
 
