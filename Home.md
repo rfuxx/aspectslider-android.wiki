@@ -15,7 +15,7 @@ This app has some basic slideshow functionality.
 - Option to filter images based on a minimum size (to avoid accidental display of icon imagery & thumbnails)
 - Swipe or use keyboard/trackball/joystick for next/prev picture
 
-Aspect Slider should also play well with tablets, but as I do not own an Andoid tablet yet, could only test it in the simuator.
+Aspect Slider also plays well with tablets, tested on several different simulated and real devices with different large screen sizes.
 
 This is actually the very first Android app which I developed and completed.
 
